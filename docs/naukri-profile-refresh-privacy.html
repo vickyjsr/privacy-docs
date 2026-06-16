@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Naukri Profile Refresh — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --text: #1e293b;
+        --text-muted: #64748b;
+        --bg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --text: #e2e8f0;
+          --text-muted: #94a3b8;
+          --bg: #0f172a;
+        }
+      }
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+        line-height: 1.6;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 20px 48px;
+        color: var(--text);
+        background: var(--bg);
+      }
+      h1 { font-size: 1.6rem; }
+      h2 { font-size: 1.1rem; margin-top: 1.6rem; }
+      p, li { font-size: 0.95rem; }
+      .updated { color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy — Naukri Profile Refresh</h1>
+    <p class="updated">Last updated: June 2026</p>
+
+    <p>
+      Naukri Profile Refresh (“the extension”) helps you save and refresh your
+      <strong>resume headline</strong> and <strong>profile summary</strong> on Naukri.com.
+      This policy describes what data the extension handles and how.
+    </p>
+
+    <p>
+      This extension is <strong>completely free</strong>. There are no subscriptions, in-app purchases, ads, or paid tiers.
+    </p>
+
+    <h2>Not affiliated with Naukri</h2>
+    <p>
+      The extension is an independent tool. It is not affiliated with, endorsed by, or sponsored by
+      Naukri.com or Info Edge India Ltd. You authenticate directly on Naukri’s website.
+    </p>
+
+    <h2>Data we collect</h2>
+    <p><strong>We do not operate backend servers for this extension.</strong> Data stays on your device unless you send it to Naukri yourself by choosing to update your profile.</p>
+    <ul>
+      <li><strong>Locally stored pool</strong> — headlines and summaries you save, in IndexedDB inside Chrome.</li>
+      <li><strong>Extension settings</strong> — e.g. setup complete flag, daily refresh enabled, in Chrome local storage.</li>
+      <li><strong>Session metadata</strong> — display name/email read from Naukri after you sign in (not your password).</li>
+      <li><strong>Chrome Sync</strong> — optional copy of your saved headline/summary pool across Chrome profiles (when Chrome sync is on).</li>
+    </ul>
+
+    <h2>Data sent to third parties</h2>
+    <ul>
+      <li>
+        <strong>Naukri.com</strong> — when you confirm an update, the extension calls Naukri’s official APIs to change your headline or summary, using your existing Naukri session cookies.
+      </li>
+      <li>
+        <strong>Google / Naukri login</strong> — sign-in happens on Naukri’s login page (e.g. “Sign in with Google” on Naukri). The extension does not receive your Google password.
+      </li>
+    </ul>
+    <p>We do not sell or share your data with advertisers or data brokers.</p>
+
+    <h2>Permissions</h2>
+    <p>The extension requests Chrome permissions only to perform the features above: storage, cookies for Naukri session, host access to naukri.com, optional alarms/notifications for daily refresh, and tab/scripting access to read your profile page when needed.</p>
+
+    <h2>Data retention &amp; deletion</h2>
+    <ul>
+      <li>Sign out removes stored auth metadata and clears cached profile reads.</li>
+      <li>Open extension <strong>Settings</strong> → <strong>Delete all local data</strong> to wipe your pool and settings.</li>
+      <li>Uninstalling the extension removes extension storage from your browser.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The extension is intended for job seekers using Naukri and is not directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy when the extension changes. The “Last updated” date will be revised accordingly.</p>
+
+    <h2>Contact</h2>
+    <p>
+      For privacy questions, contact the developer email listed on the Chrome Web Store listing for this extension.
+    </p>
+  </body>
+</html>
